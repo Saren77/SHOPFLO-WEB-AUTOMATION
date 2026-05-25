@@ -1,0 +1,41 @@
+import { Page, Locator, expect } from '@playwright/test';
+
+export class LoginPage {
+  readonly page: Page;
+  readonly usernameInput: Locator;
+  readonly passwordInput: Locator;
+  readonly loginButton: Locator;
+  readonly errorMessage: Locator;
+  readonly errorCloseButton: Locator;
+  readonly loginLogo: Locator;
+
+  constructor(page: Page) {
+    this.page = page;
+    this.usernameInput = page.locator('[data-test="username"]');
+    this.passwordInput = page.locator('[data-test="password"]');
+    this.loginButton = page.locator('[data-test="login-button"]');
+    this.errorMessage = page.locator('[data-test="error"]');
+    this.errorCloseButton = page.locator('.error-button');
+    this.loginLogo = page.locator('.login_logo');
+  }
+
+  async goto(): Promise<void> {
+    await this.page.goto('/');
+    await expect(this.loginLogo).toBeVisible();
+  }
+
+  async login(username: string, password: string): Promise<void> {
+    if (username) await this.usernameInput.fill(username);
+    if (password) await this.passwordInput.fill(password);
+    await this.loginButton.click();
+  }
+
+  async getErrorText(): Promise<string> {
+    await expect(this.errorMessage).toBeVisible();
+    return (await this.errorMessage.textContent())?.trim() ?? '';
+  }
+
+  async dismissError(): Promise<void> {
+    await this.errorCloseButton.click();
+  }
+}
