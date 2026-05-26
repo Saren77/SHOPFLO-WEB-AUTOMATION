@@ -1,3 +1,4 @@
+// This file defines custom fixtures for Playwright tests, providing reusable page objects for different test scenarios.
 import { test as base, expect } from '@playwright/test';
 import { LoginPage } from '../pages/login.page';
 import { InventoryPage } from '../pages/inventory.page';
