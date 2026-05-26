@@ -1,7 +1,7 @@
 import { test, expect } from '../../fixtures/pages.fixture';
 import { USERS, ERRORS } from '../../data/users';
 
-test.describe('TC_AUTO_N_002 — Empty username', () => {
+test.describe('Empty username', () => {
   test('submitting with blank username shows required-field error', async ({
     page,
     loginPage,

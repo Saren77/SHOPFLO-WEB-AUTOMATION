@@ -4,7 +4,7 @@ import { USERS, PRODUCTS, CHECKOUT_INFO } from '../../data/users';
 const ONESIE_SLUG = 'sauce-labs-onesie';
 const TAX_RATE = 0.08;
 
-test.describe('TC_AUTO_P_003 — End-to-end purchase', () => {
+test.describe('End-to-end purchase', () => {
   test('purchase Onesie and verify totals & confirmation', async ({
     page,
     loginPage,

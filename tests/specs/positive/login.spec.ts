@@ -1,7 +1,7 @@
 import { test, expect } from '../../fixtures/pages.fixture';
 import { USERS } from '../../data/users';
 
-test.describe('TC_AUTO_P_001 — Successful login', () => {
+test.describe('Successful login', () => {
   test('standard_user lands on inventory with 6 products', async ({
     page,
     loginPage,

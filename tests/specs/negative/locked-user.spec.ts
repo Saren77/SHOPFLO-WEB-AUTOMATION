@@ -1,7 +1,7 @@
 import { test, expect } from '../../fixtures/pages.fixture';
 import { USERS, ERRORS } from '../../data/users';
 
-test.describe('TC_AUTO_N_001 — Locked-out user', () => {
+test.describe('Locked-out user', () => {
   test('login as locked_out_user shows lockout error and stays on login', async ({
     page,
     loginPage,

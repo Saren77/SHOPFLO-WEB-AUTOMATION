@@ -3,7 +3,7 @@ import { PRODUCTS } from '../../data/users';
 
 const BACKPACK_SLUG = 'sauce-labs-backpack';
 
-test.describe('TC_AUTO_P_002 — Add item to cart', () => {
+test.describe('Add item to cart', () => {
   test('add backpack and verify cart contents', async ({
     page,
     loggedInPage: inventoryPage,

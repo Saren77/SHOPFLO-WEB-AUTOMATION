@@ -1,7 +1,7 @@
 import { test, expect } from '../../fixtures/pages.fixture';
 import { ERRORS } from '../../data/users';
 
-test.describe('TC_AUTO_N_003 — Direct URL access blocked', () => {
+test.describe('Direct URL access blocked', () => {
   test('hitting /inventory.html without a session redirects to login with error', async ({
     page,
     loginPage,
